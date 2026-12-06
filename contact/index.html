@@ -58,6 +58,7 @@
       .page-section { display: block !important; }
       .dropdown:hover .dropdown-menu { display: block; }
     </style>
+    <style>.lang-switch summary::-webkit-details-marker{display:none}</style>
 </head>
 <body class="bg-slate-50 text-gray-800 font-sans antialiased overflow-x-hidden">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3C4XXJS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -110,6 +111,34 @@
                 
                 <a href="../gallery/" class="nav-link font-medium text-gray-700 hover:text-primary">Gallery</a>
                 <a href="#" class="nav-link font-bold text-primary">Contact</a>
+                <!-- Language switcher (tambah bahasa baru di daftar bawah) -->
+                <details class="relative lang-switch">
+                    <summary class="list-none cursor-pointer flex items-center gap-1.5 border border-slate-200 rounded-full px-2.5 py-1.5 text-xs font-bold text-slate-700 hover:border-primary">
+                        <svg viewBox="0 0 60 30" width="22" height="11" aria-hidden="true" class="rounded-sm shrink-0">
+                            <clipPath id="uksd"><path d="M0,0 v30 h60 v-30 z"/></clipPath>
+                            <clipPath id="uktd"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>
+                            <g clip-path="url(#uksd)">
+                                <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+                                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                                <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uktd)" stroke="#C8102E" stroke-width="4"/>
+                                <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+                                <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+                            </g>
+                        </svg>
+                        EN
+                        <i class="fas fa-chevron-down text-[9px]"></i>
+                    </summary>
+                    <div class="absolute right-0 mt-2 w-40 bg-white rounded-xl shadow-lg border border-slate-100 py-1 z-50">
+                        <a href="../fr/" hreflang="fr" lang="fr" class="flex items-center gap-2 px-4 py-2 text-sm text-slate-700 hover:bg-blue-50">
+                        <svg viewBox="0 0 3 2" width="20" height="13" aria-hidden="true" class="rounded-sm shrink-0">
+                            <rect width="1" height="2" x="0" fill="#002395"/>
+                            <rect width="1" height="2" x="1" fill="#ffffff"/>
+                            <rect width="1" height="2" x="2" fill="#ED2939"/>
+                        </svg>
+                            Français
+                        </a>
+                    </div>
+                </details>
 
                 <a href="https://wa.me/6285933150749" target="_blank" class="bg-primary hover:bg-blue-700 text-white px-5 py-2.5 rounded-full font-semibold transition shadow-lg text-sm" onclick="gtag('event','conversion',{'send_to':'AW-18598261347/2JXcCMbzs8AdEOPkq6RF','value':100000,'currency':'IDR'});">
                     Book Now
@@ -132,6 +161,14 @@
             <a href="../pricing/" class="block px-4 py-3 rounded-xl font-bold text-gray-700 hover:bg-blue-50">Pricing</a>
             <a href="../gallery/" class="block px-4 py-3 rounded-xl font-bold text-gray-700 hover:bg-blue-50">Gallery</a>
             <a href="#" class="block px-4 py-3 rounded-xl font-bold text-primary bg-blue-50">Contact</a>
+            <a href="../fr/" hreflang="fr" lang="fr" class="flex items-center gap-2 px-4 py-3 rounded-xl font-bold text-gray-700 hover:bg-blue-50">
+                <svg viewBox="0 0 3 2" width="20" height="13" aria-hidden="true" class="rounded-sm shrink-0">
+                            <rect width="1" height="2" x="0" fill="#002395"/>
+                            <rect width="1" height="2" x="1" fill="#ffffff"/>
+                            <rect width="1" height="2" x="2" fill="#ED2939"/>
+                        </svg>
+                Français
+            </a>
         </div>
     </div>
 </nav>

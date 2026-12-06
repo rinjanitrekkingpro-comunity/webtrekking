@@ -50,6 +50,7 @@
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <link rel="stylesheet" href="../../css/style.css">
+    <style>.lang-switch summary::-webkit-details-marker{display:none}</style>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,11 +90,33 @@
                     </span>
                 </a>
                 <div class="flex items-center gap-2">
-                    <a href="../../packages/3d2n-sembalun-torean.html"
-                       hreflang="en"
-                       class="text-xs font-bold border border-slate-200 rounded-full px-3 py-1.5 text-slate-600 hover:border-primary hover:text-primary">
-                        EN
-                    </a>
+                    <details class="relative lang-switch">
+                        <summary class="list-none cursor-pointer flex items-center gap-1.5 border border-slate-200 rounded-full px-2.5 py-1.5 text-xs font-bold text-slate-700 hover:border-primary">
+                            <svg viewBox="0 0 3 2" width="20" height="13" aria-hidden="true" class="rounded-sm shrink-0">
+                                <rect width="1" height="2" x="0" fill="#002395"/>
+                                <rect width="1" height="2" x="1" fill="#ffffff"/>
+                                <rect width="1" height="2" x="2" fill="#ED2939"/>
+                            </svg>
+                            FR
+                            <i class="fas fa-chevron-down text-[9px]"></i>
+                        </summary>
+                        <div class="absolute right-0 mt-2 w-40 bg-white rounded-xl shadow-lg border border-slate-100 py-1 z-50">
+                            <a href="../../packages/3d2n-sembalun-torean.html" hreflang="en" lang="en" class="flex items-center gap-2 px-4 py-2 text-sm text-slate-700 hover:bg-blue-50">
+                                <svg viewBox="0 0 60 30" width="22" height="11" aria-hidden="true" class="rounded-sm shrink-0">
+                                    <clipPath id="uksfr"><path d="M0,0 v30 h60 v-30 z"/></clipPath>
+                                    <clipPath id="uktfr"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>
+                                    <g clip-path="url(#uksfr)">
+                                        <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+                                        <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                                        <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uktfr)" stroke="#C8102E" stroke-width="4"/>
+                                        <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+                                        <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+                                    </g>
+                                </svg>
+                                English
+                            </a>
+                        </div>
+                    </details>
                     <a href="https://wa.me/6285933150749?text=Bonjour%20Rinjani%20Trekking%20Pro%2C%20je%20souhaite%20des%20informations%20sur%20un%20trek%20du%20Rinjani."
                        target="_blank"
                        rel="noopener"

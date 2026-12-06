@@ -176,6 +176,7 @@
 }
 </script>
     <link rel="stylesheet" href="../css/style.css">
+    <style>.lang-switch summary::-webkit-details-marker{display:none}</style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
@@ -194,9 +195,39 @@
           </a>
 
               <!-- Tombol Kembali Ringkas -->
-              <a href="../" class="bg-blue-50 text-primary hover:bg-primary hover:text-white px-3 py-1.5 rounded-full text-xs font-bold transition flex items-center border border-blue-200 whitespace-nowrap">
+              <div class="flex items-center gap-2">
+                <!-- Language switcher (tambah bahasa baru di daftar bawah) -->
+                <details class="relative lang-switch">
+                    <summary class="list-none cursor-pointer flex items-center gap-1.5 border border-slate-200 rounded-full px-2.5 py-1.5 text-xs font-bold text-slate-700 hover:border-primary">
+                        <svg viewBox="0 0 60 30" width="22" height="11" aria-hidden="true" class="rounded-sm shrink-0">
+                            <clipPath id="ukss"><path d="M0,0 v30 h60 v-30 z"/></clipPath>
+                            <clipPath id="ukts"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>
+                            <g clip-path="url(#ukss)">
+                                <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+                                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                                <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#ukts)" stroke="#C8102E" stroke-width="4"/>
+                                <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+                                <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+                            </g>
+                        </svg>
+                        EN
+                        <i class="fas fa-chevron-down text-[9px]"></i>
+                    </summary>
+                    <div class="absolute right-0 mt-2 w-40 bg-white rounded-xl shadow-lg border border-slate-100 py-1 z-50">
+                        <a href="../fr/" hreflang="fr" lang="fr" class="flex items-center gap-2 px-4 py-2 text-sm text-slate-700 hover:bg-blue-50">
+                        <svg viewBox="0 0 3 2" width="20" height="13" aria-hidden="true" class="rounded-sm shrink-0">
+                            <rect width="1" height="2" x="0" fill="#002395"/>
+                            <rect width="1" height="2" x="1" fill="#ffffff"/>
+                            <rect width="1" height="2" x="2" fill="#ED2939"/>
+                        </svg>
+                            Français
+                        </a>
+                    </div>
+                </details>
+                <a href="../" class="bg-blue-50 text-primary hover:bg-primary hover:text-white px-3 py-1.5 rounded-full text-xs font-bold transition flex items-center border border-blue-200 whitespace-nowrap">
                   <i class="fas fa-arrow-left mr-1"></i> Home
               </a>
+                </div>
 
           </div>
 
@@ -220,6 +251,31 @@
         </div>
     </header>
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+
+        <!-- DECEMBER PROMO -->
+        <a href="rinjani-december-pay-on-arrival-2026.html"
+           class="group flex flex-col sm:flex-row items-stretch bg-gradient-to-r from-red-600 to-amber-500 text-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition mb-8">
+            <img src="../images/rinjani-trek-group-start.jpg"
+                 alt="Hikers ready to start their Rinjani trek with Rinjani Trekking Pro"
+                 width="1200"
+                 height="900"
+                 decoding="async"
+                 class="w-full sm:w-64 h-44 sm:h-auto object-cover">
+            <div class="p-6 md:p-8 flex flex-col justify-center">
+                <span class="text-[11px] font-extrabold uppercase tracking-widest mb-2">
+                    December 2026 only
+                </span>
+                <h2 class="font-heading font-extrabold text-xl md:text-2xl leading-tight mb-2">
+                    No deposit: book now, pay when you arrive
+                </h2>
+                <p class="text-sm text-white/90 mb-3">
+                    Last treks before Rinjani closes on 1 January 2027. Pay at our Senaru office or your Sembalun hotel.
+                </p>
+                <span class="text-sm font-bold">
+                    Read more <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                </span>
+            </div>
+        </a>
 
         <!-- FEATURED GUIDE -->
         <a href="complete-guide-rinjani-2026.html" class="group grid md:grid-cols-2 bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition mb-12">
